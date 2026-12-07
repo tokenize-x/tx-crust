@@ -46,20 +46,20 @@ var tools = []Tool{
 	// https://go.dev/dl/
 	BinaryTool{
 		Name:    Go,
-		Version: "1.24.6",
+		Version: "1.25.9",
 		Local:   true,
 		Sources: Sources{
 			TargetPlatformLinuxAMD64: {
-				URL:  "https://go.dev/dl/go1.24.6.linux-amd64.tar.gz",
-				Hash: "sha256:bbca37cc395c974ffa4893ee35819ad23ebb27426df87af92e93a9ec66ef8712",
+				URL:  "https://go.dev/dl/go1.25.9.linux-amd64.tar.gz",
+				Hash: "sha256:00859d7bd6defe8bf84d9db9e57b9a4467b2887c18cd93ae7460e713db774bc1",
 			},
 			TargetPlatformDarwinAMD64: {
-				URL:  "https://go.dev/dl/go1.24.6.darwin-amd64.tar.gz",
-				Hash: "sha256:4a8d7a32052f223e71faab424a69430455b27b3fff5f4e651f9d97c3e51a8746",
+				URL:  "https://go.dev/dl/go1.25.9.darwin-amd64.tar.gz",
+				Hash: "sha256:92cb78fba4796e218c1accb0ea0a214ef2094c382049a244ad6505505d015fbe",
 			},
 			TargetPlatformDarwinARM64: {
-				URL:  "https://go.dev/dl/go1.24.6.darwin-arm64.tar.gz",
-				Hash: "sha256:4e29202c49573b953be7cc3500e1f8d9e66ddd12faa8cf0939a4951411e09a2a",
+				URL:  "https://go.dev/dl/go1.25.9.darwin-arm64.tar.gz",
+				Hash: "sha256:9528be7329b9770631a6bd09ca2f3a73ed7332bec01d87435e75e92d8f130363",
 			},
 		},
 		Binaries: map[string]string{
